@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 240" width="860" height="240" role="img" aria-label="Advent of Code — Python solutions (2015–present)">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090F1D" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#10241C" />
+    </linearGradient>
+    <radialGradient id="glowA" cx="18%" cy="35%" r="36%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowB" cx="85%" cy="80%" r="42%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FACC15" />
+      <stop offset="55%" stop-color="#4ADE80" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="titleAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FACC15" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#bg)" stroke="#1E293B" stroke-width="2" />
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#glowA)" />
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#glowB)" />
+
+  <!-- Subtle corner stars -->
+  <g opacity="0.20" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22">
+    <text x="766" y="50">*</text>
+    <text x="794" y="42">*</text>
+    <text x="782" y="68">*</text>
+  </g>
+
+  <!-- Emblem: Halo ring + golden star + pine tree -->
+  <g transform="translate(118, 120)">
+    <circle cx="0" cy="0" r="64" fill="#0F172A" opacity="0.9" />
+    <circle cx="0" cy="0" r="60" fill="none" stroke="url(#ringGrad)" stroke-width="7" stroke-linecap="round" stroke-dasharray="312 66" transform="rotate(-18)" />
+    <circle cx="43" cy="-42" r="9" fill="#FACC15" />
+    <circle cx="43" cy="-42" r="14" fill="#FACC15" opacity="0.22" />
+
+    <polygon points="0,-39 3.6,-29 14,-29 5.6,-22.8 8.8,-12.5 0,-18.8 -8.8,-12.5 -5.6,-22.8 -14,-29 -3.6,-29" fill="#FACC15" />
+    <path d="M 0 -13 L -19 9 H 19 Z" fill="#0B1324" stroke="#34D399" stroke-width="3.4" stroke-linejoin="round" />
+    <path d="M 0 3 L -26 29 H 26 Z" fill="#0B1324" stroke="#34D399" stroke-width="3.4" stroke-linejoin="round" />
+    <line x1="0" y1="29" x2="0" y2="39" stroke="#FACC15" stroke-width="4.5" stroke-linecap="round" />
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="220" y="95" font-size="48" font-weight="800" letter-spacing="-1.1" fill="#F8FAFC">
+      Advent of <tspan fill="url(#titleAccent)">Code</tspan>
+    </text>
+    <text x="222" y="129" font-size="16.5" font-weight="400" fill="#94A3B8">
+      Python puzzle solutions (2015–present), managed cleanly with uv
+    </text>
+
+    <g transform="translate(220, 152)">
+      <rect x="0" y="0" width="560" height="42" rx="21" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+      <text x="24" y="27" text-anchor="middle" font-size="16" fill="#FACC15">&#9733;</text>
+      <text x="42" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#E2E8F0">
+        $ uv run 2025/001.py <tspan fill="#64748B">· 8 years · 101 solutions</tspan>
+      </text>
+      <rect x="472" y="10" width="74" height="22" rx="11" fill="#FACC15" opacity="0.16" />
+      <text x="509" y="25" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="0.7" fill="#FACC15">PYTHON</text>
+    </g>
+  </g>
+</svg>
