@@ -1,4 +1,6 @@
-# advent-of-code
+<p align="center">
+  <img src="assets/banner.svg" alt="Advent of Code — Python puzzle solutions (2015–present), managed with uv" width="100%" />
+</p>
 
 🎄 Advent of Code solutions in Python (2015–present)
 
