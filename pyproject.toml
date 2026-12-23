@@ -5,12 +5,12 @@ description = "🎄 Advent of Code solutions in Python (2015–present)"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "matplotlib>=3.10.8",
+    "matplotlib>=3.11.2",
     "numpy>=2.3.5",
     "rich>=13.9.4",
-    "scipy>=1.16.3",
-    "scipy-stubs==1.16.3.2",
-    "shapely>=2.1.2",
+    "scipy>=1.18.1",
+    "scipy-stubs==1.18.1.1",
+    "shapely>=2.2.0",
 ]
 
 [build-system]
